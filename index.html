@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica Medical Duarte - Derechos y Deberes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <img src="./imagenes/imagotipo_cmd@4x.png" alt="Logo Clínica Medical Duarte" class="logo">
+    <p class="slogan">Trabajamos con sentido humano</p>
+  </header>
+
+  <div class="login-container" id="login">
+    <h2>Ingreso del Paciente</h2>
+    <form id="loginForm">
+      <input type="text" id="nombre" placeholder="Nombre completo" required>
+      <input type="text" id="documento" placeholder="Número de documento" required>
+      <input type="date" id="fechaNacimiento" required>
+      <input type="email" id="correo" placeholder="Correo electrónico" required>
+      <input type="password" id="contrasena" placeholder="Contraseña" required>
+      <input type="text" id="habitacion" placeholder="Número de habitación" required>
+      <button type="submit">Ingresar</button>
+    </form>
+  </div>
+
+  <div class="content" id="contenido" style="display: none;">
+    <h2>Bienvenido/a <span id="nombrePaciente"></span> de la habitación <span id="habitacionNum"></span></h2>
+
+    <h3>🛡️ Derechos del paciente</h3>
+    <ul id="derechos"></ul>
+
+    <h3>📜 Deberes del paciente</h3>
+    <ul id="deberes"></ul>
+
+    <!-- 🔵 Botón para ir al juego -->
+    <div style="margin-top: 20px;">
+      <a href="./juego.html" class="btn-juego">¡Jugar a clasificar Derechos y Deberes!</a>
+    </div>
+
+    <button onclick="cerrarSesion()">Cerrar sesión</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego Derechos y Deberes</title>
+    <link rel="stylesheet" href="./style_juego.css">
+</head>
+<body>
+    <header>
+        <img src="./imagenes/imagotipo_cmd@4x.png" alt="Logo Clínica Medical Duarte" class="logo">
+        <h1>Clínica Medical Duarte</h1>
+        <p class="slogan">¡Cuidando la salud con alegría!</p>
+    </header>
+    <main>
+        <section class="juego">
+            <h2 id="pregunta">Cargando pregunta...</h2>
+            <div class="botones">
+                <button id="btnDerecho" class="btn">DERECHO</button>
+                <button id="btnDeber" class="btn">DEBER</button>
+            </div>
+            <p id="resultado"></p>
+            <p id="puntaje">Puntaje: 0</p>
+            <button id="btnReiniciar" style="display: none;" class="btn reiniciar">Reiniciar</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Clínica Medical Duarte</p>
+    </footer>
+    <script src="./juego.js"></script>
+</body>
+</html>

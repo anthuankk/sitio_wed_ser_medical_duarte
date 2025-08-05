@@ -1,0 +1,80 @@
+/* style.css */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-image: url('./imagenes/fondo2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+
+
+header {
+    background: #4dd0e1;
+    padding: 00.2em;
+}
+
+.logo {
+    height: 200px;
+}
+
+h1 {
+    margin: 0.2em 0;
+    color: #02575a;
+}
+
+.slogan {
+    margin: 0;
+    font-size: 1.1em;
+    color: #004d40;
+}
+
+main {
+    padding: 4em;
+}
+
+.juego {
+    background: #fff8e1;
+    margin: auto;
+    padding: 2em;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-width: 500px;
+}
+
+.botones {
+    margin: 1em 0;
+}
+
+.btn {
+    background-color: #ffca28;
+    border: none;
+    padding: 1em 2em;
+    margin: 0.5em;
+    font-size: 1.2em;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.reiniciar {
+    background-color: #29b6f6;
+    color: white;
+}
+
+footer {
+    background: #4dd0e1;
+    color: white;
+    padding: 1em;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

@@ -1,0 +1,116 @@
+/* ----------------- Estilos globales ----------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    background-color: #f9fbfc;
+    line-height: 1.6;
+  }
+  
+  /* ----------------- Encabezado fijo ----------------- */
+  header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 3px solid #0077b6;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    z-index: 1000;
+  }
+  
+  header .logo {
+    width: 120px;
+  }
+  
+  header h1 {
+    color: #01497c;
+    font-size: 1.8em;
+  }
+  
+  body.with-header {
+    padding-top: 140px;
+  }
+  
+  /* ----------------- Pantalla de inicio ----------------- */
+  .pantalla-inicio {
+    background: url('./imagenes/fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 40px 20px;
+    position: relative;
+  }
+  
+  .pantalla-inicio::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.685);
+    z-index: 0;
+  }
+  
+  .pantalla-inicio * {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .pantalla-inicio img.logo-inicio {
+    width: 900px;
+    margin-bottom: 20px;
+  }
+  
+  .pantalla-inicio h1 {
+    font-size: 2.2em;
+    color: white;
+  }
+  
+  .pantalla-inicio .slogan {
+    font-size: 1.3em;
+    color: #d0f0ff;
+    margin-bottom: 30px;
+    font-style: italic;
+  }
+  
+  .btn-ingresar {
+    background-color: #00b4d8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-ingresar:hover {
+    background-color: #0096c7;
+  }
+  
+  /* ----------------- Responsive ----------------- */
+  @media (max-width: 600px) {
+    header h1 {
+      font-size: 1.5em;
+    }
+  
+    .pantalla-inicio h1 {
+      font-size: 1.8em;
+    }
+  
+    .pantalla-inicio img.logo-inicio {
+      width: 160px;
+    }
+  }
+  
