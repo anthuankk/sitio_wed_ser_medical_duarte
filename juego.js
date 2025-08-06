@@ -1,11 +1,11 @@
 // js/juego.js
 const preguntas = [
-  { texto: "Ir al médico cuando estoy enfermo", tipo: "DERECHO" },
-  { texto: "Cepillarme los dientes todos los días", tipo: "DEBER" },
-  { texto: "Vacunarme para proteger mi salud", tipo: "DERECHO" },
-  { texto: "Comer frutas y verduras", tipo: "DEBER" },
-  { texto: "Recibir atención médica", tipo: "DERECHO" },
-  { texto: "No faltar a mis citas médicas", tipo: "DEBER" }
+  { texto: "Conocer todos los trámites administrativos", tipo: "DERECHO" },
+  { texto: "Mantener el buen orden y aseo en la institución", tipo: "DEBER" },
+  { texto: "Ser informado de todo lo relacionado con su atención", tipo: "DERECHO" },
+  { texto: "Exponer claramente su estado de salud y la causa de su visita", tipo: "DEBER" },
+  { texto: "Respetar su privacidad, confidencialidad de la información y contar con una historia clínica íntegra, veraz y legible", tipo: "DERECHO" },
+  { texto: "Expresar la información que se solicita para prestar un buen servicio", tipo: "DEBER" }
 ];
 
 let puntaje = 0;
